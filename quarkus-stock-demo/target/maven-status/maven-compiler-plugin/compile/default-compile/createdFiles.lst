@@ -1,0 +1,4 @@
+com\example\stock\repository\ProductoRepository.class
+com\example\stock\resource\ProductoResource.class
+com\example\stock\entity\Producto.class
+com\example\stock\dto\StockProductoResponse.class
